@@ -5,9 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sodiqjon-maxammadjonov" alt="sodiqjon-maxammadjonov" /></a> </p>
 
-- 🔭 I’m currently working on [Zendor SMM Bot](https://github.com/sodiqjon-maxammadjonov/alve-smm.git)
 
-- 🌱 I’m currently learning **Vibe coding AI**
 
 - 📝 I regularly write articles on [https://t.me/flutter_dev_nova](https://t.me/flutter_dev_nova)
 
