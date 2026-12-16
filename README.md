@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **panda281106@gmail.com**
 
-- 📄 Know about my experiences [https://link-in-bio-iota.vercel.app)
+- 📄 Know about my experiences https://link-in-bio-iota.vercel.app
 
 - ⚡ Fun fact **PostgreSQL is my playground, and every table tells a story.**
 
