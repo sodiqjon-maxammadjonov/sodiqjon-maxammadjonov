@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **panda281106@gmail.com**
 
-- 📄 Know about my experiences [https://link-in-bio-iota.vercel.app/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnQVwqOkhy0lmCB2371NOlfFrWXKPj3C0Jy-oEgzRSPYRN1ho4uqaexdgIkN0_aem_AAWWI8MvHFz6ctmVsbvsDA#portfolio](https://link-in-bio-iota.vercel.app/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnQVwqOkhy0lmCB2371NOlfFrWXKPj3C0Jy-oEgzRSPYRN1ho4uqaexdgIkN0_aem_AAWWI8MvHFz6ctmVsbvsDA#portfolio)
+- 📄 Know about my experiences [https://link-in-bio-iota.vercel.app)
 
 - ⚡ Fun fact **PostgreSQL is my playground, and every table tells a story.**
 
