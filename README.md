@@ -9,7 +9,7 @@
 
 - 📝 I regularly write articles on [https://t.me/flutter_dev_nova](https://t.me/flutter_dev_nova)
 
-- 📫 How to reach me **panda281106@gmail.com**
+- 📫 How to reach me **anklbenz281106@gmail.com**
 
 - 📄 Know about my experiences https://link-in-bio-iota.vercel.app
 
